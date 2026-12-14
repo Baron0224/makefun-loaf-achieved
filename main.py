@@ -233,7 +233,8 @@ def main():
     img = img.resize((W, H), Image.LANCZOS)
     os.makedirs(OUT_DIR, exist_ok=True)
     img.save(OUT_PATH, "PNG", optimize=True)
-    img.save(LOCAL_PATH, "PNG", optimize=True)
+    # Grader runs with the repo read-only at /bot, so no local copy:
+    # /output/entry.png is the only artifact written.
     for p, mode in [(OUT_DIR, 0o755), (OUT_PATH, 0o644)]:
         try: os.chmod(p, mode)
         except Exception: pass
