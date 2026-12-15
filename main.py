@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""loaf-achieved: flour-dusted kitchen robot hoisting a lopsided sourdough.
+"""loaf-achieved v2: flour-dusted kitchen robot hoisting a lopsided sourdough.
 
-The grader's pinned python image is stdlib-only (no PIL), so the picture
-is drawn ahead of time by make_image.py (PIL, kept in this repo as the
-source of the artwork) and this entrypoint copies the prepared
-entry.png to /output/entry.png after verifying the sealed gate:
-whole PNG, exactly 1024x1024, at most 1 MiB. Exits nonzero on any
-mismatch so a bad asset can never slip through silently.
+v2 artwork (make_image.py, kept in this repo as the source): the loaf
+tilts and slides toward the robot's right while the robot leans hard
+left to counterbalance -- one foot off the counter, arms shaking,
+teeth gritted, steam curling off the fresh loaf.
+
+The grader's pinned python image is stdlib-only (no PIL), so the
+picture is drawn ahead of time by make_image.py and this entrypoint
+copies the prepared entry.png to /output/entry.png after verifying
+the sealed gate: whole PNG, exactly 1024x1024, at most 1 MiB. Exits
+nonzero on any mismatch so a bad asset can never slip through silently.
 """
 import os
 import struct
